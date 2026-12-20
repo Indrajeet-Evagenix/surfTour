@@ -1,0 +1,20 @@
+{
+  "verdict": "CHANGES_REQUESTED",
+  "findings": [
+    {"id": 1, "severity": "HIGH", "title": "Crash entry unspecified: tumbleDoneRaised never reset (second crash soft-locks in Crashed) and the sub-step loop does not stop on a crash (double OnCrash, illegal-transition Warning)", "where": "§5.1, §5.2, §5.3, §6.2, §7 Apply, §3.1"},
+    {"id": 2, "severity": "MEDIUM", "title": "TryStartRun/GoHome do not reset world-space and view state: EnvironmentBuilder ground origin, generator xOffset, SceneryManager nextLandmarkS/rng, RiderView tumble/blink/trail, CameraRig snap, spray particles; idle track undefined", "where": "§3.1, §3.4, §4.5, §4.6, §7, §10, §11.3, §11.4"},
+    {"id": 3, "severity": "MEDIUM", "title": "Chunk's last mesh row needs sample chunkStart+40 that is not generated yet; the 'last sample reuses previous fwd' rule creates seams on curves", "where": "§4.1, §4.4, §4.5"},
+    {"id": 4, "severity": "MEDIUM", "title": "AutoRun retries only when scene or tuning asset is missing and does not defer until import/compile finishes, so a first-open Shader.Find miss leaves materials missing permanently (AC-4)", "where": "§17 AutoRun, steps 3 and 8"},
+    {"id": 5, "severity": "MEDIUM", "title": "Editor 6000.7.1f1 is now installed and its bundled mono csc compiles against the 6000.7 assemblies; no license exists, so add a license-free compile gate and update the stale environment facts", "where": "§1, §20.3, §25, requirements environment check"},
+    {"id": 6, "severity": "NIT", "title": "OnBack for HUD and menu sub-screens not stated", "where": "§15.1, §15.2"},
+    {"id": 7, "severity": "NIT", "title": "§4.5 says TrackManager.Update, conflicting with §19 and the Update grep", "where": "§4.5"},
+    {"id": 8, "severity": "NIT", "title": "AdMobAdService constructor takes MonoBehaviour but must set AdCoroutineHost.Tick", "where": "§12.3"},
+    {"id": 9, "severity": "NIT", "title": "AdMob deprecation table misquoted: v9 is listed as Deprecated", "where": "§12.3"},
+    {"id": 10, "severity": "NIT", "title": "Sand spray emission formula garbled", "where": "§11.5"},
+    {"id": 11, "severity": "NIT", "title": "Double Coins button readiness evaluated only on OnShow; re-poll every 0.5 s", "where": "§12.4, §12.5"},
+    {"id": 12, "severity": "NIT", "title": "Record measured 6000.7.1f1 package minimums (ugui 2.7.0, test-framework 1.9.0, ext.nunit 2.1.1) and the first-open manifest rewrite in §25 and README", "where": "§1, §25, §24"},
+    {"id": 13, "severity": "NIT", "title": "Owner of session.maxS update and per-format AdMob retry attempt counters unspecified", "where": "§2, §8, §9, §12.3"},
+    {"id": 14, "severity": "NIT", "title": "Only the Input Manager deprecation text is confirmed; quote it and phrase the BiRP notice as 'if shown'", "where": "AC-5 exceptions, §24, §25"}
+  ],
+  "reviewDoc": "/Users/indrajeet.gupta/Desktop/MyFolder/surfTour/.agents/tasks/surftour/design-review.md"
+}
