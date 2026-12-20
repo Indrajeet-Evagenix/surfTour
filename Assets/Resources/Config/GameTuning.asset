@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c917b467d0b5e543950b201fca7dd04, type: 3}
+  m_Name: GameTuning
+  m_EditorClassIdentifier: SurfTour.Runtime::SurfTour.Config.GameTuning
+  track:
+    chunkLength: 40
+    viewAhead: 320
+    keepBehind: 60
+    rowStep: 2
+    pipeRadius: 7
+    rimAngle: 75
+    riderMaxAngle: 68
+    lipWidth: 1.2
+    skirtLateral: 14
+    clearance: 1
+    groundSlopeDeg: 9
+    bumpAmp1: 0.9
+    bumpLen1: 180
+    bumpAmp2: 0.6
+    bumpLen2: 73
+    corridorX: 45
+    corridorStopX: 60
+    maxHeading: 40
+    hardMaxHeading: 45
+    straightStartChunks: 2
+    shiftThreshold: 1500
+  rider:
+    steerDegPerScreen: 150
+    steerSmooth: 0.06
+    maxLateralRate: 200
+    airLateralRate: 100
+    airSteerFactor: 0.5
+    wallHoldAngle: 20
+    wallSlideBack: 45
+    curveDrift: 0.8
+    jumpVel: 8.5
+    rampVelSmall: 11.5
+    rampVelBig: 15
+    gravity: 28
+    flipRate: 600
+    flipAssistDeg: 100
+    perfectTol: 15
+    okTol: 45
+    boostPerFlip: 3
+    boostPerfect: 2
+    boostMax: 10
+    boostDecay: 2
+    speedAccel: 12
+    halfLength: 0.5
+    halfWidth: 0.45
+  difficulty:
+    rampDistance: 3000
+    speedStart: 18
+    speedRamp: 14
+    speedLatePerM: 0.0005
+    speedCap: 36
+    rowGapStart: 40
+    rowGapEnd: 18
+    oneObstacleUntil: 400
+    twoObstaclesUntil: 1500
+    pillarsFrom: 800
+    rampGapStart: 140
+    rampGapEnd: 110
+    bigRampStart: 0.1
+    bigRampEnd: 0.4
+    yawRateStart: 0.5
+    yawRateEnd: 1.3
+    curveChanceStart: 0.5
+    curveChanceEnd: 0.8
+    safeStart: 80
+    rampsFrom: 120
+  spawn:
+    laneAngles:
+    - -50
+    - -25
+    - 0
+    - 25
+    - 50
+    stoneBlockChance: 0.3
+    pillarChance: 0.25
+    coinLineChance: 0.55
+    coinLineMin: 6
+    coinLineMax: 10
+    coinSpacing: 2.5
+    coinHeight: 0.6
+    coinArcCount: 8
+    rampApproachClear: 15
+    rampLandingMargin: 6
+    rampHalfLength: 3
+    coinPickupVertical: 1.3
+  score:
+    pointsPerMeter: 1
+    pointsPerCoin: 10
+    pointsPerFlip: 150
+    perfectBonus: 100
+    comboWindow: 5
+    comboMaxMult: 5
+  revive:
+    rewindMeters: 10
+    clearAhead: 50
+    invulnSeconds: 2.5
+    offerSeconds: 5
+    coinBaseCost: 100
+    maxCoinRevives: 2
+    restartSpeedFactor: 0.6
+  ads:
+    forceMock: 0
+    interstitialMinLifetimeRuns: 3
+    interstitialEveryNRuns: 3
+    mockRewardedSeconds: 3
+    mockInterstitialSeconds: 2
+    mockNotReadyChance: 0
+  cam:
+    back: 9
+    up: 4.2
+    lookAhead: 8
+    lateralFollow: 0.55
+    posSmooth: 0.1
+    rotSharpness: 10
+    fov: 60
+    boostFov: 4
+    landKickFov: 6
+    shakeAmp: 0.25
+    shakeTime: 0.3
+  input:
+    swipeMinDist: 0.05
+    swipeMaxTime: 0.3
+    swipeVerticalRatio: 1.2
+    holdMinTime: 0.12
+    wallHoldDragEps: 0.002
